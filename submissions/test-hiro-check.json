@@ -1,0 +1,10 @@
+{
+ "format": "muse-submission",
+ "version": 1,
+ "rev": 1,
+ "entry": {
+  "id": "test-hiro-check",
+  "name": "テスト確認用（ヒロ）",
+  "note": "受け口の動作確認のための試し申請です。承認は不要です。"
+ }
+}
