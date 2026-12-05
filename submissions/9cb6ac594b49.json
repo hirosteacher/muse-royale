@@ -1,7 +1,7 @@
 {
  "format": "muse-submission",
  "version": 1,
- "rev": 1,
+ "rev": 2,
  "entry": {
   "id": "9cb6ac594b49",
   "name": "アホマンコ2号",
@@ -53,6 +53,6 @@
    ]
   },
   "resolve": "ご主人様の名に恥じないよう、最後まで媚びて、隠れて、必死に生き残りマンコッ。追い詰められたら命乞いだってしマンコッ、それでも諦めず、ご主人様の待つ場所へ必ず帰りマンコー！",
-  "allow_hard": false
+  "allow_hard": true
  }
 }
