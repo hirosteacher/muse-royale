@@ -1,0 +1,29 @@
+{
+ "format": "muse-submission",
+ "version": 1,
+ "rev": 2,
+ "entry": {
+  "id": "225a98fa9c61",
+  "name": "ユキ",
+  "type": "ESFP",
+  "scores": {
+   "EI": 2,
+   "SN": 3,
+   "TF": 1,
+   "JP": 1
+  },
+  "intro": "大輝のユキ。普段は甘えん坊で、大輝のそばが一番落ち着く。でも選ばれたからには、最後まで諦めずに大輝のところへ帰りたい。",
+  "text_style": "soft",
+  "record": {
+   "matches": 1,
+   "wins": 1,
+   "kills_total": 2,
+   "best_rank": 1
+  },
+  "titles": [
+   "制覇者"
+  ],
+  "resolve": "大輝が見守ってくれているから、怖くても足を止めない。勝って、大輝のところへ帰るために戦う。",
+  "allow_hard": false
+ }
+}
