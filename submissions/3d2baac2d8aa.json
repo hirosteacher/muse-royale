@@ -1,7 +1,7 @@
 {
  "format": "muse-submission",
  "version": 1,
- "rev": 2,
+ "rev": 3,
  "entry": {
   "id": "3d2baac2d8aa",
   "name": "ロボ娘",
@@ -52,6 +52,6 @@
    ]
   },
   "resolve": "メインシステム、格闘モード起動。",
-  "allow_hard": false
+  "allow_hard": true
  }
 }
